@@ -1,6 +1,6 @@
-Changes in version 69:
+Changes in version 70:
 
-+ Update SCAS
++ upgrade to SCAS 3.2
 
 Changes in version 68:
 

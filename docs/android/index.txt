@@ -1,7 +1,7 @@
 Mathematical editor - Android notepad sample, interfaced to the Scala Algebra System (ScAS)
 Computations with symbols as well as numbers : BigIntegers, Rationals, Polynomials, Rational functions, Complex numbers
-Supported operations: + - * / ^integer
-Functions: div, mod, factorial, factor, real, imag, conjugate
+Supported operations: + - * / ^rational
+Functions: div, mod, factorial, factor, real, imag, conjugate, sqrt
 Comparison operators: = <> <= < >= >
 Boolean operators: & | ^ ! =>
 Constants: pi
@@ -12,6 +12,9 @@ Interaction through "Evaluate" action on selected text:
 
 Graphing:
 graph(f(x), x) "Evaluate"
+
+Algebraic equations:
+solve(p(x), x, n_opt)
 
 Planned:
 Algebraic functions
