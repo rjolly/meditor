@@ -11,3 +11,4 @@ assert(eval("conjugate(sqrt(<math><cn>2</cn></math>)-sqrt(<math><cn>-1</cn></mat
 assert(eval("solve(<math><cn>1</cn></math>-<math><ci>x</ci></math>, <math><ci>x</ci></math>)").toString == "<math><cn>1</cn></math>")
 assert(eval("solve(<math><cn>1</cn></math>-<math><ci>x</ci></math>^<math><cn>2</cn></math>, <math><ci>x</ci></math>)").toString == "<math><cn>1</cn></math>")
 assert(eval("solve(<math><cn>1</cn></math>-<math><ci>x</ci></math>^<math><cn>3</cn></math>, <math><ci>x</ci></math>)").toString == "<math><cn>1</cn></math>")
+assert(eval("solve(<math><cn>1</cn></math>-<math><ci>x</ci></math>^<math><cn>4</cn></math>, <math><ci>x</ci></math>)").toString == "<math><cn>1</cn></math>")
