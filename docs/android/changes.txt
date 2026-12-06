@@ -1,3 +1,8 @@
+Changes in version 71:
+
++ upgrade to SCAS 3.3
++ upgrade to JSCL 2.4.19
+
 Changes in version 70:
 
 + upgrade to SCAS 3.2

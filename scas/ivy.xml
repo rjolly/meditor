@@ -16,7 +16,7 @@
     </publications>
     <dependencies>
         <dependency org="net.sourceforge.jscl-meditor" name="base" rev="1.0" conf="runtime->default"/>
-        <dependency org="com.github.rjolly" name="scas.application_3" rev="3.2" conf="runtime->default"/>
+        <dependency org="com.github.rjolly" name="scas.application_3" rev="3.3" conf="runtime->default"/>
         <dependency org="org.scala-lang" name="scala3-repl_3" rev="3.9.0" conf="runtime->default"/>
     </dependencies>
 </ivy-module>
