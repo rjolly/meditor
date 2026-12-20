@@ -1,3 +1,7 @@
+Changes in version 72:
+
++ upgrade to SCAS 3.4
+
 Changes in version 71:
 
 + upgrade to SCAS 3.3
