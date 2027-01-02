@@ -45,7 +45,7 @@ val sn = (0 until n).foldLeft(r.zero)((l, i) => l + s(m - 1)(m + i) * 2\(m + i))
 eqs += sm + sn - an * bm
 
 var time = System.currentTimeMillis();
-val g = eqs.toList.gb(true).filter(_.head._1 < s(0)(0).head._1)
+val g = eqs.toList.gb(true).filter(_.headPowerProduct < s(0)(0).headPowerProduct)
 time = System.currentTimeMillis() - time;
 println(g.show)
 println("time: " + time)
